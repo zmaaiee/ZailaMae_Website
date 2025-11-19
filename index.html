@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Zaila's Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <h1>Zaila's Profile</h1>
+      <nav>
+        <a href="#bio">Bio</a> |
+        <a href="#hobbies">Hobbies</a> |
+        <a href="#contact">Contact Information</a>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+
+        <!-- BIO SECTION -->
+        <section id="bio">
+          <h2>About Me</h2>
+          <picture>
+            <source srcset="assets/zaila.jpg" media="(max-width: 600px)">
+            <source srcset="assets/zaila.jpg" media="(max-width: 1200px)">
+            <img src="assets/zaila.jpg" alt="Zaila">
+          </picture>
+
+          <p data-role="student">
+            Hello! I am Zaila Mae Llanillo, a third-year Information Technology student from
+            Technological University of the Philippines - Manila.
+          </p>
+        </section>
+
+        <hr>
+
+        <!-- HOBBIES SECTION -->
+        <section id="hobbies">
+          <h2>Hobbies</h2>
+          <ul>
+            <li data-hobby="reading">Reading articles/books</li>
+            <li data-hobby="watching">Watching films/tv shows/documentaries</li>
+            <li data-hobby="music">Listening to my Spotify playlists</li>
+          </ul>
+
+          <details>
+            <summary>Interests</summary>
+            <ul>
+              <li>Foreign Language</li>
+              <li>Wildlife Biology</li>
+              <li>Performing Arts</li>
+            </ul>
+          </details>
+
+          <aside>
+            <h3>Quote</h3>
+            <p>"You only live once, but if you do it right, once is enough."</p>
+          </aside>
+
+          <h2>Playlist</h2>
+          <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/HGl75kurxok?si=F1RNhIKPq0MaVRia"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </section>
+
+        <hr>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+          <h2>Contact Information</h2>
+
+          <form>
+            <div class="form-group">
+                <label>Email:</label><br>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone:</label><br>
+                <input type="tel" name="phone" placeholder="123-456-7890"
+                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth:</label><br>
+                <input type="date" name="birthdate" required>
+            </div>
+
+            <div class="form-group">
+                <label>Favorite Color:</label><br>
+                <input type="color" name="favecolor">
+            </div>
+
+            <button type="submit">Send</button>
+
+            </form>
+        </section>
+
+      </article>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Connect with me:</p>
+      <a href="https://www.facebook.com/zailamae.llanillo/" target="_blank">Facebook</a>
+    </footer>
+
+  </body>
+</html>
